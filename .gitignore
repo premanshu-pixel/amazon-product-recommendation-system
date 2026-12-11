@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.vscode/
+.env
+
+# Dataset files
+dataset/*.csv
+
+# Generated charts
+*.png
