@@ -1,151 +1,91 @@
-# Amazon Product Recommendation System
+# 🛒 Amazon Product Recommendation System
 
-## About the Project
+### Personalized Product Recommendations Using Collaborative Filtering
 
-The Amazon Product Recommendation System is a Data Science and Machine Learning project that recommends products to users based on their previous ratings and the preferences of other users.
+A Data Science and Machine Learning project that recommends products to users based on their previous ratings and the preferences of other users using collaborative filtering techniques.
 
-This project uses **Collaborative Filtering** to generate personalized product recommendations using the Amazon Fine Food Reviews dataset.
+---
 
-## Features
+## 🎓 Internship Details
 
-- User-Based Collaborative Filtering
-- Item-Based Collaborative Filtering
-- Product recommendations based on user ratings
-- Model comparison using Precision@K, Recall@K, and RMSE
-- Data analysis and visualization
-- Interactive Streamlit dashboard
+- **Organization:** CODTECH IT Solutions
+- **Intern ID:** CIS662
+- **Project:** Amazon Product Recommendation System
 
-## Technologies Used
+---
 
-- Python
-- Pandas and NumPy
-- Scikit-learn
-- Matplotlib and Seaborn
-- Streamlit
-- Git and GitHub
+## 🚀 About the Project
 
-## Dataset
+The Amazon Product Recommendation System is a Data Science and Machine Learning project designed to generate personalized product recommendations.
 
-The project uses the Amazon Fine Food Reviews dataset from Kaggle.
+The project uses the **Amazon Fine Food Reviews Dataset** to analyze user ratings and product interactions.
 
-Dataset link: https://www.kaggle.com/datasets/snap/amazon-fine-food-reviews
+Collaborative Filtering techniques are implemented to identify similar users and products, helping generate relevant recommendations based on historical rating patterns.
 
-Download `Reviews.csv` and place it inside the `dataset/` folder.
+The project also includes model evaluation, data analysis, visualization, and an interactive Streamlit dashboard.
+
+## ✨ Features
+
+- User-Based Collaborative Filtering.
+- Item-Based Collaborative Filtering.
+- Personalized product recommendations.
+- Recommendations based on user ratings.
+- Model comparison using Precision@K, Recall@K, and RMSE.
+- Exploratory Data Analysis.
+- Data visualization.
+- Interactive Streamlit dashboard.
+- Product recommendation analysis.
+
+## 🧠 Recommendation Techniques
+
+### 1. User-Based Collaborative Filtering
+
+Identifies users with similar rating patterns and recommends products that similar users have rated positively.
+
+### 2. Item-Based Collaborative Filtering
+
+Identifies products with similar rating patterns and recommends products based on a user's previous interactions and ratings.
+
+## 🛠️ Technologies Used
+
+| Category | Technologies |
+|---|---|
+| Programming Language | Python |
+| Data Processing | Pandas, NumPy |
+| Machine Learning | Scikit-learn |
+| Data Visualization | Matplotlib, Seaborn |
+| Web Application | Streamlit |
+| Version Control | Git, GitHub |
+
+## 📊 Dataset Information
+
+**Dataset:** Amazon Fine Food Reviews
+
+**Source:** Kaggle
+
+Dataset Link: https://www.kaggle.com/datasets/snap/amazon-fine-food-reviews
+
+The dataset contains Amazon food product reviews, user ratings, product information, and review-related details.
+
+### Important Dataset Features
+
+- UserId
+- ProductId
+- Score
+- Summary
+- Text
+- Time
+
+**Dataset Setup:**
+
+1. Download the dataset from Kaggle.
+2. Extract the downloaded files.
+3. Locate `Reviews.csv`.
+4. Place the file inside the project's `dataset/` folder.
 
 **Note:** Dataset files are not included in this repository because of their large file size.
 
-## Project Structure
+## 🏗️ Project Workflow
 
-```text
-recommendation-engine/
-│
-├── dataset/
-│   └── (Download dataset here)
-│
-├── src/
-│   ├── inspect_data.py
-│   ├── preprocess_data.py
-│   ├── analyze_data.py
-│   ├── user_based_recommendation.py
-│   ├── item_based_recommendation.py
-│   ├── compare_models.py
-│   ├── evaluate_models.py
-│   └── visualize_results.py
-│
-├── dashboard/
-│   └── app.py
-│
-├── README.md
-├── requirements.txt
-└── .gitignore
-```
-
-## Installation and Setup
-
-1. Clone the repository:
-
-```bash
-git clone https://github.com/premanshu-pixel/amazon-product-recommendation-system.git
-```
-
-2. Open the project folder:
-
-```bash
-cd amazon-product-recommendation-system
-```
-
-3. Create a virtual environment:
-
-```bash
-python -m venv venv
-```
-
-4. Activate the environment:
-
-```bash
-venv\Scripts\activate
-```
-
-5. Install the required libraries:
-
-```bash
-pip install -r requirements.txt
-```
-
-6. Download the dataset from Kaggle and place `Reviews.csv` inside the `dataset/` folder.
-
-## Running the Project
-
-Run the preprocessing script:
-
-```bash
-python src/preprocess_data.py
-```
-
-Run the recommendation algorithms:
-
-```bash
-python src/user_based_recommendation.py
-```
-
-```bash
-python src/item_based_recommendation.py
-```
-
-Run model evaluation:
-
-```bash
-python src/evaluate_models.py
-```
-
-Launch the Streamlit dashboard:
-
-```bash
-streamlit run dashboard/app.py
-```
-
-## Recommendation Techniques
-
-**1. User-Based Collaborative Filtering**
-
-Finds users with similar rating patterns and recommends products that similar users liked.
-
-**2. Item-Based Collaborative Filtering**
-
-Finds products with similar rating patterns and recommends products based on a user's previous ratings.
-
-## Model Evaluation
-
-The recommendation models are evaluated using:
-
-- Precision@K
-- Recall@K
-- Root Mean Squared Error (RMSE)
-
-The project also includes visual comparisons of model performance.
-
-## Future Improvements
-
-- Display actual product names instead of Product IDs.
-- Improve recommendation accuracy.
-- Integrate real-time
+1. Dataset collection and loading.
+2. Data inspection
